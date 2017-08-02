@@ -1,4 +1,3 @@
-Welcome to the truss wiki!
 
 Here is a way to wrap an http handler with a custom `main.go`
 
