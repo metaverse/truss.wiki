@@ -1,5 +1,5 @@
 The tool `truss` can do many things, however different subsets of truss
-functionality have different levels of support by the team. This document expands on what those levels of support are, and provides examples of actions which fall in that level of support. As development of truss continues, individual use cases may move between the levels of support.
+functionality have different levels of support by the team. This document expands on what those levels of support are, and provides examples of actions which fall in each level of support. As development of truss continues, individual use cases may move between the levels of support.
 
 ## Support Level 1 (yes, definitely supported)
 
