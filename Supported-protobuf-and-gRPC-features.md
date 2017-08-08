@@ -1,4 +1,3 @@
-# Supported protobuf and gRPC features
 Services with truss are defined with protobuf and gRPC files (`.proto` files).
 
 truss has various levels of support for different protobuf language features. This page will briefly describe some supported and not currently supported features.
